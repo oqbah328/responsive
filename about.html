@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>my web responsive</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <section class="Sub-header">
+        <nav>
+            <a href="index.html"> <img src="./images/logo.png"></a>
+            <div class="nav-links" id="navlinks">
+                <i class="fa fa-times" onclick="hidemenu()"></i>
+              <ul>
+                    <li><a href="./index.html">HOME</a></li>
+                    <li><a href="./about.html">ABOUT</a></li>
+                    <li><a href="./course.html">COURSE</a></li>
+                    <li><a href="./blog.html">BLOG</a></li>
+                    <li><a href="./contact.html">CONTAT</a></li>
+
+
+                </ul>
+
+            </div>
+
+            <i class="fa fa-bars" onclick="showmenu()"></i>
+        </nav>
+        <h1>About Us</h1>
+    </section>
+
+    <section class="about-us">
+        <div class="row">
+            <div class="about-col">
+                <h1>We are the world's Largest University</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae corporis vitae qui deleniti! Ex,
+                    repellat, possimus, ea maxime ad dolorem voluptate quia qui dolores minus iusto. Unde iusto
+                    doloribus debitis?orem ipsum dolor sit amet consectetur adipisicing elit. Recusandae corporis vitae
+                    qui deleniti! Ex, repellat, possimus, ea maxime ad dolorem voluptate quia qui dolores minus iusto.
+                    Unde iusto doloribus debitis?</p>
+                <a href="" class="hero-btn red-btn">EXPLORE NOW</a>
+            </div>
+            <div class="about-col">
+                <img src="./images/about.jpg" alt="">
+            </div>
+        </div>
+    </section>
+
+    <section class="footer">
+        <h4>About US</h4>
+        <P>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Placeat quibusdam ducimus inventore quis dolor
+            totam pariatur aperiam neque unde<br> ullam provident molestiae, atque eos sapiente nemo nulla consequuntur
+            iste labore!</P>
+        <div class="icon">
+            <i class="fa-brands fa-facebook-f"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-linkedin-in"></i>
+        </div>
+        <p> Made with <i class="fa-regular fa-heart"></i> by Easy Tutorials </p>
+    </section>
+    <script>
+        var navlinks = document.getElementById("navlinks")
+        function showmenu() {
+            navlinks.style.right = "0";
+        }
+        function hidemenu() {
+            navlinks.style.right = "-200px";
+        }
+    </script>
+</body>
+
+</html>
